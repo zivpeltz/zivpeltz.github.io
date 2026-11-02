@@ -495,6 +495,44 @@ code { display: block; }
 .project-link:hover { color: var(--accent3); text-shadow: 0 0 10px var(--glow); }
 .project-link-disabled { font-size: .82rem; color: var(--text-muted); font-style: italic; }
 
+.project-card.wide { grid-column: span 2; }
+
+/* ── Experience ── */
+#experience { background: linear-gradient(to bottom, var(--bg), var(--bg2)); }
+.timeline { position: relative; display: flex; flex-direction: column; gap: 18px; padding-left: 22px; }
+.timeline::before {
+  content: ''; position: absolute; left: 0; top: 6px; bottom: 6px;
+  width: 2px; background: linear-gradient(to bottom, var(--accent2), var(--border));
+}
+.timeline-item {
+  position: relative;
+  display: grid; grid-template-columns: 160px 1fr; gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gb-1);
+  padding: 22px 26px;
+  transition: border-color .25s;
+}
+.timeline-item::before {
+  content: ''; position: absolute; left: -29px; top: 26px;
+  width: 10px; height: 10px; background: var(--accent2);
+  box-shadow: 0 0 10px var(--glow);
+}
+.timeline-item:hover { border-left-color: var(--accent2); }
+.timeline-meta { display: flex; flex-direction: column; gap: 8px; }
+.timeline-date { font-family: var(--mono); font-size: .8rem; color: var(--accent3); }
+.timeline-kind {
+  align-self: flex-start;
+  font-family: var(--pixel); font-size: .45rem; padding: 4px 8px;
+  background: rgba(139,172,15,.12); color: var(--accent2); border: 1px solid var(--border2);
+}
+.timeline-body h3 { font-size: 1.02rem; font-weight: 700; color: var(--accent3); margin-bottom: 4px; }
+.timeline-role { font-size: .82rem; color: var(--accent2); margin-bottom: 10px; font-family: var(--mono); }
+.timeline-body p, .timeline-body li { font-size: .86rem; color: var(--text-muted); line-height: 1.7; }
+.timeline-body strong { color: var(--accent3); }
+.timeline-body ul { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.timeline-chips { margin-top: 32px; }
+
 /* ── Contact ── */
 #contact { background: var(--bg); }
 .contact-sub { font-size: 1rem; color: var(--text-muted); max-width: 520px; margin-top: -36px; margin-bottom: 48px; line-height: 1.75; }
@@ -607,7 +645,9 @@ code { display: block; }
   .skills-grid   { grid-template-columns: 1fr; }
   .about-grid    { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
-  .project-card.featured { grid-column: span 1; }
+  .project-card.featured, .project-card.wide { grid-column: span 1; }
+  .timeline-item { grid-template-columns: 1fr; gap: 12px; }
+  .timeline-meta { flex-direction: row; align-items: center; }
 
   /* About cards — disable slide-in hover transform (finger-unfriendly) */
   .about-card:hover  { transform: none; }

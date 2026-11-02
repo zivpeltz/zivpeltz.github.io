@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ziv Peltz — Software Developer</title>
-  <meta name="description" content="Portfolio of Ziv Peltz — CS student and software developer specializing in systems programming, mobile development, and AI-powered applications." />
+  <meta name="description" content="Portfolio of Ziv Peltz — Computer Science student at Tel Aviv University building systems software, applied AI/ML tools, and full-stack &amp; mobile apps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -23,7 +23,9 @@
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="cv.pdf" target="_blank" class="nav-link">CV ↓</a></li>
       </ul>
       <a href="https://github.com/zivpeltz" target="_blank" class="nav-cta">GitHub ↗</a>
       <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
@@ -36,7 +38,9 @@
     <a href="#about"   class="nav-link" id="mob-about">About</a>
     <a href="#skills"  class="nav-link" id="mob-skills">Skills</a>
     <a href="#projects" class="nav-link" id="mob-projects">Projects</a>
+    <a href="#experience" class="nav-link" id="mob-experience">Experience</a>
     <a href="#contact" class="nav-link" id="mob-contact">Contact</a>
+    <a href="cv.pdf" target="_blank" class="nav-link" id="mob-cv">CV ↓</a>
     <a href="https://github.com/zivpeltz" target="_blank" class="nav-cta" id="mob-github">GitHub ↗</a>
   </div>
 
@@ -56,26 +60,27 @@
         <span class="highlight-cycle" id="highlight-cycle">systems software</span>
       </p>
       <p class="hero-desc">
-        I build Linux system tools, explore OS internals, and work on a Game Boy emulator in C on my spare time. Passionate about how computers work at the metal level.
+        CS student at Tel Aviv University. I built a complete Game Boy emulator from scratch in C, an AI-powered guitar practice app with neural source separation, and a handful of web and Android apps. Happiest when I get to see how computers work at the metal level.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn-primary" id="view-work-btn">View My Work</a>
+        <a href="cv.pdf" target="_blank" class="btn-ghost" id="hero-cv-btn">Download CV ↓</a>
         <a href="https://www.linkedin.com/in/ziv-peltz/" target="_blank" class="btn-ghost">LinkedIn ↗</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
-          <span class="stat-num" data-target="8">0</span>
-          <span class="stat-label">Repositories</span>
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Projects</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat">
-          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-num" data-target="7">0</span>
           <span class="stat-label">Languages</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat">
-          <span class="stat-num" data-target="3">0</span>
-          <span class="stat-label">Years Coding</span>
+          <span class="stat-num" data-target="512">0</span>
+          <span class="stat-label">Opcodes Emulated</span>
         </div>
       </div>
     </div>
@@ -96,15 +101,15 @@
     self.name  = <span class="str">"Ziv Peltz"</span>
     self.edu   = <span class="str">"BSc CS @ TAU"</span>
     self.skills = [
-      <span class="str">"Python"</span>, <span class="str">"C"</span>,
-      <span class="str">"Java"</span>, <span class="str">"C#"</span>
+      <span class="str">"C"</span>, <span class="str">"Python"</span>,
+      <span class="str">"TypeScript"</span>, <span class="str">"Kotlin"</span>
     ]
-    self.wip = <span class="str">"GB Emulator"</span>
+    self.wip = <span class="str">"Cheeseboxd"</span>
 
   <span class="kw">def</span> <span class="fn">passion</span>(self):
     <span class="kw">return</span> [
-      <span class="str">"Linux"</span>,
-      <span class="str">"OS Internals"</span>,
+      <span class="str">"Emulators"</span>,
+      <span class="str">"AI Audio"</span>,
       <span class="str">"Low-Level C"</span>
     ]
 
@@ -141,36 +146,37 @@
       <div class="about-grid">
         <div class="about-text">
           <p>
-            I'm a Computer Science student at <strong>Tel Aviv University</strong> (BSc, minor in Entrepreneurship) with a deep fascination for how computers work at the lowest levels. My coursework spans data structures, computer architecture, and software design — all with strong grades.
+            I'm a Computer Science student at <strong>Tel Aviv University</strong> (B.Sc., minor in Entrepreneurship) with hands-on experience across systems programming, applied AI/ML, and full-stack &amp; mobile development. Some of my grades: Extended Intro to CS (98), Computer Structure (92), Software 1 (92), Algorithms (90).
           </p>
           <p>
-            Before university I served <strong>3 years in the IDF</strong> as a Combat Soldier and Operations Sergeant at the 162 Division fire center during the Swords of Steel war. That experience gave me discipline, leadership under pressure, and the ability to perform in high-stakes environments.
+            Before university I served <strong>3 years in the IDF Artillery Corps</strong>, starting as a combat soldier, then as Resources NCO of the 215th Artillery Brigade, and during the <strong>Swords of Iron</strong> war as Operations Sergeant at the 162nd Division's fire center. That taught me to stay precise and work as a team under real pressure.
           </p>
           <p>
-            My ambition is to work close to the metal: Linux kernel development, OS internals, and systems tools. In my spare time I'm working on a Game Boy emulator in C — engineering the CPU fetch-decode-execute cycle to deeply understand hardware-software interfacing at the lowest level.
+            I love going close to the metal. I built a cycle-accurate Game Boy emulator in C from scratch: all 512 CPU opcodes, the PPU, a 4-channel APU. I like that just as much as training neural nets on audio or shipping an Android app end-to-end with LLM-assisted development. I learn fast, sweat the details, and I'm <strong>looking for my first software engineering role</strong>.
           </p>
           <div class="about-chips">
             <span class="chip">🎓 TAU — CS + Entrepreneurship</span>
             <span class="chip">🪖 IDF Veteran</span>
             <span class="chip">🐧 Linux Enthusiast</span>
             <span class="chip">⚙️ Systems Programmer</span>
+            <span class="chip">🤖 Applied AI</span>
           </div>
         </div>
         <div class="about-card-stack">
           <div class="about-card card-1">
-            <div class="about-card-icon">🐧</div>
-            <h3>Linux & OS Internals</h3>
-            <p>Fascinated by kernels, system calls, scheduling, and memory management</p>
-          </div>
-          <div class="about-card card-2">
             <div class="about-card-icon">⚙️</div>
             <h3>Systems Programming</h3>
-            <p>Writing tight, efficient C — emulators, data structures, bare-metal logic</p>
+            <p>Tight, efficient C: CPU emulation, memory banking, CPython extensions, manual memory management</p>
+          </div>
+          <div class="about-card card-2">
+            <div class="about-card-icon">🎸</div>
+            <h3>Applied AI &amp; Audio</h3>
+            <p>PyTorch, neural source separation, NMF and DTW alignment for real-world music tools</p>
           </div>
           <div class="about-card card-3">
             <div class="about-card-icon">📱</div>
-            <h3>Mobile Dev</h3>
-            <p>Full-stack Android apps with real-time data and polished native UIs</p>
+            <h3>Full-Stack &amp; Mobile</h3>
+            <p>REST APIs with Node &amp; PostgreSQL, React front-ends, and native Android apps in Jetpack Compose</p>
           </div>
         </div>
       </div>
@@ -188,16 +194,24 @@
           <h3 class="skill-cat-title">Languages</h3>
           <div class="skill-bars">
             <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>C</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90" style="--c:#60a5fa"></div></div>
+            </div>
+            <div class="skill-bar-item">
               <div class="skill-bar-header"><span>Python</span><span class="skill-pct">90%</span></div>
               <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90" style="--c:#a78bfa"></div></div>
             </div>
             <div class="skill-bar-item">
-              <div class="skill-bar-header"><span>C</span><span class="skill-pct">85%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85" style="--c:#60a5fa"></div></div>
-            </div>
-            <div class="skill-bar-item">
               <div class="skill-bar-header"><span>Java</span><span class="skill-pct">75%</span></div>
               <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75" style="--c:#fb923c"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>TypeScript</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75" style="--c:#38bdf8"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Kotlin</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70" style="--c:#c084fc"></div></div>
             </div>
             <div class="skill-bar-item">
               <div class="skill-bar-header"><span>C#</span><span class="skill-pct">65%</span></div>
@@ -214,25 +228,34 @@
           <h3 class="skill-cat-title">Domains</h3>
           <div class="skill-tags">
             <span class="skill-tag tag-purple">Systems Programming</span>
-            <span class="skill-tag tag-blue">Linux Kernel</span>
-            <span class="skill-tag tag-pink">OS Internals</span>
-            <span class="skill-tag tag-orange">Data Structures & Algorithms</span>
+            <span class="skill-tag tag-blue">CPU Emulation</span>
+            <span class="skill-tag tag-pink">Computer Architecture</span>
+            <span class="skill-tag tag-orange">Memory Management</span>
+            <span class="skill-tag tag-green">Neural Networks (CNN)</span>
+            <span class="skill-tag tag-purple">Audio Source Separation</span>
+            <span class="skill-tag tag-blue">NMF &amp; DTW</span>
+            <span class="skill-tag tag-pink">Signal Processing</span>
+            <span class="skill-tag tag-orange">REST APIs</span>
             <span class="skill-tag tag-green">Android Development</span>
-            <span class="skill-tag tag-purple">CPU Architecture</span>
-            <span class="skill-tag tag-blue">Memory Management</span>
-            <span class="skill-tag tag-pink">Device Drivers</span>
+            <span class="skill-tag tag-purple">LLM-Assisted Dev</span>
           </div>
         </div>
 
         <div class="skill-category">
-          <h3 class="skill-cat-title">Tools & Frameworks</h3>
+          <h3 class="skill-cat-title">Tools &amp; Frameworks</h3>
           <div class="tool-grid">
             <div class="tool-item"><span class="tool-icon">🐧</span><span>Linux</span></div>
             <div class="tool-item"><span class="tool-icon">🗃️</span><span>Git / GitHub</span></div>
             <div class="tool-item"><span class="tool-icon">🐳</span><span>Docker</span></div>
+            <div class="tool-item"><span class="tool-icon">🔥</span><span>PyTorch</span></div>
+            <div class="tool-item"><span class="tool-icon">⚡</span><span>FastAPI</span></div>
+            <div class="tool-item"><span class="tool-icon">⚛️</span><span>React / Vite</span></div>
+            <div class="tool-item"><span class="tool-icon">🟩</span><span>Node / Express</span></div>
+            <div class="tool-item"><span class="tool-icon">🐘</span><span>PostgreSQL / Prisma</span></div>
+            <div class="tool-item"><span class="tool-icon">📱</span><span>Jetpack Compose</span></div>
+            <div class="tool-item"><span class="tool-icon">🎮</span><span>OpenGL / GLFW</span></div>
             <div class="tool-item"><span class="tool-icon">🐍</span><span>NumPy / sklearn</span></div>
-            <div class="tool-item"><span class="tool-icon">🤖</span><span>LLM APIs</span></div>
-            <div class="tool-item"><span class="tool-icon">⚡</span><span>CPython API</span></div>
+            <div class="tool-item"><span class="tool-icon">🔌</span><span>CPython API</span></div>
           </div>
         </div>
 
@@ -247,7 +270,6 @@
       <h2 class="section-title">Things I've Built</h2>
       <div class="projects-grid">
 
-        <!-- Gameboy Emulator - Featured -->
         <div class="project-card featured" id="proj-gameboy-feat">
           <div class="project-glow"></div>
           <div class="project-header">
@@ -256,90 +278,97 @@
               <span class="badge-featured">Featured</span>
             </div>
           </div>
-          <h3 class="project-title">Game Boy Emulator <span class="project-sub">/ WIP Side Project</span></h3>
+          <h3 class="project-title">Game Boy (DMG) Emulator <span class="project-sub">/ from scratch</span></h3>
           <p class="project-desc">
-            Working on a hand-crafted Game Boy emulator in C on my spare time — implementing the Sharp LR35902 CPU with instruction decoding, the fetch-decode-execute cycle, memory-mapped I/O, and cycle-accurate timing. A deep personal dive into hardware-software interfacing from the ground up.
+            A cycle-accurate Nintendo Game Boy emulator built from scratch in C99. It implements the full Sharp LR35902 instruction set (all 512 opcodes) with accurate flags, DAA, and hardware interrupts. The PPU renders background, window, and 40 sprites at 160×144 and ~59.7 FPS, and a 4-channel APU with a 512 Hz frame sequencer streams 44.1 kHz stereo audio through PulseAudio/ALSA. It also has MBC1/MBC3 banking, OAM DMA, 9-slot save states that serialize all hardware state, configurable key bindings, and an interactive terminal debugger.
           </p>
           <div class="project-tech">
-            <span class="tech-tag">C</span>
+            <span class="tech-tag">C99</span>
+            <span class="tech-tag">OpenGL</span>
+            <span class="tech-tag">GLFW</span>
+            <span class="tech-tag">PulseAudio</span>
             <span class="tech-tag">CPU Emulation</span>
-            <span class="tech-tag">Memory Management</span>
-            <span class="tech-tag">Hardware I/O</span>
-            <span class="tech-tag">Systems Programming</span>
+            <span class="tech-tag">Memory Banking</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/zivpeltz/Gameboy-emulator" target="_blank" class="project-link">View on GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Neviim -->
+        <div class="project-card" id="proj-guitar">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🎸</div>
+            <div class="project-badges">
+              <span class="badge-featured">AI / ML</span>
+            </div>
+          </div>
+          <h3 class="project-title">Guitar Helper</h3>
+          <p class="project-desc">
+            An AI music practice app that renders guitar tabs and plays them note-by-note in sync with the real recording, a backing track, or AI-separated stems (Demucs). Score-informed NMF with Wiener masking removes a single guitar part, and chroma-based DTW auto-sync with Theil–Sen tempo repair gets the median alignment error down to ~0.1 s.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">Demucs</span>
+            <span class="tech-tag">DTW</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/zivpeltz/Guitar_Helper" target="_blank" class="project-link">View on GitHub ↗</a>
+          </div>
+        </div>
+
         <div class="project-card" id="proj-neviim">
           <div class="project-glow"></div>
           <div class="project-header">
-            <div class="project-icon">🤖</div>
+            <div class="project-icon">🔮</div>
             <div class="project-badges">
               <span class="badge-stars">⭐ 2</span>
             </div>
           </div>
           <h3 class="project-title">Neviim</h3>
           <p class="project-desc">
-            A fully functional prediction market Android app built end-to-end through LLM-assisted development. Demonstrates my ability to scope, architect, and ship complex software products by leveraging AI collaboration effectively — from backend design to native UI.
+            A play-money Polymarket simulator for Android that pulls live markets via Retrofit. It uses an MVVM/StateFlow architecture, resolves bets in the background with WorkManager, and is fully localized to Hebrew RTL. I scoped, architected and shipped it end-to-end with LLM-assisted development.
           </p>
           <div class="project-tech">
-            <span class="tech-tag">LLM-Assisted Dev</span>
-            <span class="tech-tag">Android</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">REST API</span>
+            <span class="tech-tag">Kotlin</span>
+            <span class="tech-tag">Jetpack Compose</span>
+            <span class="tech-tag">Retrofit</span>
+            <span class="tech-tag">MVVM</span>
+            <span class="tech-tag">WorkManager</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/zivpeltz/Neviim" target="_blank" class="project-link">View on GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Linux Ambition Card -->
-        <div class="project-card" id="proj-linux">
+        <div class="project-card" id="proj-cheeseboxd">
           <div class="project-glow"></div>
           <div class="project-header">
-            <div class="project-icon">🐧</div>
-            <div class="project-badges"><span class="badge-wip">In Progress</span></div>
+            <div class="project-icon">🧀</div>
+            <div class="project-badges">
+              <span class="badge-wip">In Progress</span>
+            </div>
           </div>
-          <h3 class="project-title">Linux Systems Work</h3>
+          <h3 class="project-title">Cheeseboxd</h3>
           <p class="project-desc">
-            Exploring Linux kernel internals: system calls, process scheduling, virtual memory, and device drivers. Actively learning the kernel source and building small system-level tools and modules in C.
+            A Letterboxd-style social rating platform for cheese. The REST API is built on Express, Zod and JWT auth, with trigram search (pg_trgm), rating histograms, user lists and Wikipedia API integration, all backed by PostgreSQL running in Docker.
           </p>
           <div class="project-tech">
-            <span class="tech-tag">C</span>
-            <span class="tech-tag">Linux Kernel</span>
-            <span class="tech-tag">System Calls</span>
-            <span class="tech-tag">Drivers</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Express</span>
+            <span class="tech-tag">Prisma</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Docker</span>
           </div>
           <div class="project-links">
-            <span class="project-link-disabled">Ongoing exploration</span>
+            <a href="https://github.com/zivpeltz/Letterboxd_Cheese" target="_blank" class="project-link">View on GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Software Project (C) -->
-        <div class="project-card" id="proj-swproj">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon">🛠️</div>
-          </div>
-          <h3 class="project-title">Software Project — C</h3>
-          <p class="project-desc">
-            A multi-part university project series implementing complex algorithms and data structures entirely in C. Focused on manual memory management, performance optimization, and writing production-quality systems code.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">C</span>
-            <span class="tech-tag">Algorithms</span>
-            <span class="tech-tag">Memory Management</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseOne" target="_blank" class="project-link">KMeans ↗</a>
-            <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseTwo" target="_blank" class="project-link">KMeans++ ↗</a>
-          </div>
-        </div>
-
-        <!-- SymNMF Final Project -->
         <div class="project-card" id="proj-symnmf">
           <div class="project-glow"></div>
           <div class="project-header">
@@ -347,20 +376,19 @@
           </div>
           <h3 class="project-title">SymNMF Clustering</h3>
           <p class="project-desc">
-            Final project of the Software Project course. High-performance graph clustering via Symmetric NMF — engineered a custom C extension using the CPython API to accelerate heavy matrix operations, with strict manual memory management and accuracy evaluation against K-means.
+            Final project of the TAU Software Project course. It does graph clustering with Symmetric Non-negative Matrix Factorization, using a custom C extension (CPython API) for the heavy matrix updates and strict manual memory management. Clustering quality is evaluated against K-means with scikit-learn silhouette scores.
           </p>
           <div class="project-tech">
-            <span class="tech-tag">Python</span>
             <span class="tech-tag">C</span>
+            <span class="tech-tag">Python</span>
             <span class="tech-tag">CPython API</span>
-            <span class="tech-tag">sklearn</span>
+            <span class="tech-tag">scikit-learn</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/zivpeltz/final-project" target="_blank" class="project-link">View on GitHub ↗</a>
+            <a href="https://github.com/LBornstein/SoftwareProject-Final" target="_blank" class="project-link">View on GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Audio Genre Classification -->
         <div class="project-card" id="proj-audio-nn">
           <div class="project-glow"></div>
           <div class="project-header">
@@ -368,40 +396,100 @@
           </div>
           <h3 class="project-title">Audio Genre Classifier</h3>
           <p class="project-desc">
-            Designed and trained a neural network to classify music genres from raw audio. Built a data pipeline converting audio signals into visual frequency maps (spectrograms), leveraging image-based pattern recognition for genre prediction.
+            A neural network I designed and trained to classify music genres. Its data pipeline converts audio signals into spectrogram images so the model can pick up genre patterns visually.
           </p>
           <div class="project-tech">
             <span class="tech-tag">Python</span>
             <span class="tech-tag">Neural Network</span>
+            <span class="tech-tag">Spectrograms</span>
             <span class="tech-tag">Signal Processing</span>
-            <span class="tech-tag">sklearn</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/zivpeltz/Audio-Genre-Classifier" target="_blank" class="project-link">View on GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Data Structures -->
-        <div class="project-card" id="proj-ds">
+        <div class="project-card wide" id="proj-uni">
           <div class="project-glow"></div>
           <div class="project-header">
-            <div class="project-icon">🌳</div>
+            <div class="project-icon">🛠️</div>
           </div>
-          <h3 class="project-title">Data Structures Suite</h3>
+          <h3 class="project-title">Additional University Projects</h3>
           <p class="project-desc">
-            Two-part series implementing advanced data structures including AVL trees, heaps, and graph algorithms. Built in Java and Python with a focus on algorithmic correctness and performance analysis.
+            Team projects from my TAU coursework: a lexer in Lex/Flex (Compilation), Python networking (Communication Networks), C exercises like K-means and K-means++ (Software Project), and AVL trees, heaps and graph algorithms in Java and Python (Data Structures).
           </p>
           <div class="project-tech">
+            <span class="tech-tag">C</span>
             <span class="tech-tag">Java</span>
             <span class="tech-tag">Python</span>
+            <span class="tech-tag">Lex/Flex</span>
+            <span class="tech-tag">Networking</span>
             <span class="tech-tag">Algorithms</span>
           </div>
           <div class="project-links">
+            <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseOne" target="_blank" class="project-link">KMeans ↗</a>
+            <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseTwo" target="_blank" class="project-link">KMeans++ ↗</a>
             <a href="https://github.com/zivpeltz/DataStructures1" target="_blank" class="project-link">DS1 ↗</a>
             <a href="https://github.com/zivpeltz/DataStructures2" target="_blank" class="project-link">DS2 ↗</a>
+            <a href="https://github.com/zivpeltz" target="_blank" class="project-link">All repos ↗</a>
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-label">// experience &amp; education</div>
+      <h2 class="section-title"><span class="prompt-prefix">&#62;&nbsp;</span>history</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2024 — Present</span>
+            <span class="timeline-kind">EDU</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Tel Aviv University</h3>
+            <p class="timeline-role">B.Sc. in Computer Science · Minor in Entrepreneurship</p>
+            <p>Relevant coursework: Extended Intro to CS <strong>(98)</strong>, Computer Structure <strong>(92)</strong>, Software 1 <strong>(92)</strong>, Algorithms <strong>(90)</strong>, Data Structures <strong>(88)</strong>.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2021 — 2024</span>
+            <span class="timeline-kind">IDF</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Israel Defense Forces — Artillery Corps</h3>
+            <p class="timeline-role">Operations Sergeant · Resources NCO · Combat Soldier</p>
+            <ul>
+              <li>During the Swords of Iron war, served as Operations Sergeant at the 162nd Division's fire center, coordinating operations under high-pressure conditions.</li>
+              <li>Served as Resources NCO of the 215th Artillery Brigade, after serving as a combat soldier.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2015 — 2021</span>
+            <span class="timeline-kind">EDU</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Irony Hey High School</h3>
+            <p class="timeline-role">Mofet class · Physics &amp; Computer Science majors</p>
+            <p>Full Matriculation with Honors (average <strong>117</strong>). Psychometric Entrance Test score: <strong>702</strong> (2022).</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="about-chips timeline-chips">
+        <span class="chip">🗣️ Hebrew — Native</span>
+        <span class="chip">🗣️ English — Fluent</span>
+        <span class="chip">🛂 Israeli &amp; Romanian citizen</span>
       </div>
     </div>
   </section>
@@ -411,7 +499,7 @@
     <div class="section-inner">
       <div class="section-label">// get in touch</div>
       <h2 class="section-title">Let's Connect</h2>
-      <p class="contact-sub">I'm actively looking for opportunities. Whether you have a job offer, a cool project, or just want to chat — my inbox is open.</p>
+      <p class="contact-sub">I'm looking for my first software engineering role. If you have an opportunity, a cool project, or just want to chat, my inbox is open.</p>
       <div class="contact-cards">
         <a href="mailto:zivpeltz@gmail.com" class="contact-card" id="contact-email">
           <div class="contact-icon">✉️</div>
@@ -436,6 +524,14 @@
             <span class="contact-value">github.com/zivpeltz</span>
           </div>
           <div class="contact-arrow">↗</div>
+        </a>
+        <a href="cv.pdf" target="_blank" class="contact-card" id="contact-cv">
+          <div class="contact-icon">📄</div>
+          <div class="contact-info">
+            <span class="contact-label">Résumé</span>
+            <span class="contact-value">Download CV (PDF)</span>
+          </div>
+          <div class="contact-arrow">↓</div>
         </a>
       </div>
     </div>

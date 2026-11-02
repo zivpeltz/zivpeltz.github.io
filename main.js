@@ -85,7 +85,7 @@
 (function () {
   const el = document.getElementById('highlight-cycle');
   if (!el) return;
-  const phrases = ['systems software', 'Linux internals', 'low-level C', 'Android apps', 'CPU emulators'];
+  const phrases = ['systems software', 'CPU emulators', 'AI audio tools', 'Android apps', 'full-stack web apps'];
   let idx = 0;
   setInterval(() => {
     el.style.opacity = '0';
@@ -100,7 +100,7 @@
 /* ── Scroll reveal ─────────────────────────────── */
 (function () {
   const targets = document.querySelectorAll(
-    '.about-card, .skill-category, .project-card, .contact-card, .section-title, .section-label'
+    '.about-card, .skill-category, .project-card, .contact-card, .timeline-item, .section-title, .section-label'
   );
   targets.forEach((el, i) => {
     el.classList.add('reveal');
