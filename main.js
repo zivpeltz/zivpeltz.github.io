@@ -85,7 +85,7 @@
 (function () {
   const el = document.getElementById('highlight-cycle');
   if (!el) return;
-  const phrases = ['systems software', 'CPU emulators', 'AI audio tools', 'Android apps', 'full-stack web apps'];
+  const phrases = ['systems software', 'CPU emulators', 'AI audio tools', 'Android apps', 'desktop apps', 'full-stack web apps'];
   let idx = 0;
   setInterval(() => {
     el.style.opacity = '0';

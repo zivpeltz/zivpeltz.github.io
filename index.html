@@ -60,7 +60,7 @@
         <span class="highlight-cycle" id="highlight-cycle">systems software</span>
       </p>
       <p class="hero-desc">
-        CS student at Tel Aviv University. I built a complete Game Boy emulator from scratch in C, an AI-powered guitar practice app with neural source separation, and a handful of web and Android apps. Happiest when I get to see how computers work at the metal level.
+        CS student at Tel Aviv University. I built a Game Boy emulator in C that passes the standard CPU test ROMs, a desktop app that explains lecture slides with AI, and a handful of web and Android apps. Happiest when I get to see how computers work at the metal level.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn-primary" id="view-work-btn">View My Work</a>
@@ -69,7 +69,7 @@
       </div>
       <div class="hero-stats">
         <div class="stat">
-          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-num" data-target="9">0</span>
           <span class="stat-label">Projects</span>
         </div>
         <div class="stat-divider"></div>
@@ -79,7 +79,7 @@
         </div>
         <div class="stat-divider"></div>
         <div class="stat">
-          <span class="stat-num" data-target="512">0</span>
+          <span class="stat-num" data-target="500">0</span>
           <span class="stat-label">Opcodes Emulated</span>
         </div>
       </div>
@@ -104,7 +104,7 @@
       <span class="str">"C"</span>, <span class="str">"Python"</span>,
       <span class="str">"TypeScript"</span>, <span class="str">"Kotlin"</span>
     ]
-    self.wip = <span class="str">"Cheeseboxd"</span>
+    self.wip = <span class="str">"Guitaringo"</span>
 
   <span class="kw">def</span> <span class="fn">passion</span>(self):
     <span class="kw">return</span> [
@@ -152,7 +152,7 @@
             Before university I served <strong>3 years in the IDF Artillery Corps</strong>, starting as a combat soldier, then as Resources NCO of the 215th Artillery Brigade, and during the <strong>Swords of Iron</strong> war as Operations Sergeant at the 162nd Division's fire center. That taught me to stay precise and work as a team under real pressure.
           </p>
           <p>
-            I love going close to the metal. I built a cycle-accurate Game Boy emulator in C from scratch: all 512 CPU opcodes, the PPU, a 4-channel APU. I like that just as much as training neural nets on audio or shipping an Android app end-to-end with LLM-assisted development. I learn fast, sweat the details, and I'm <strong>looking for my first software engineering role</strong>.
+            I love going close to the metal. I built a Game Boy emulator in C with the full CPU instruction set, the PPU and a 4-channel APU, and it passes all 11 of Blargg's CPU instruction tests. I like that just as much as aligning tabs to audio or shipping a desktop app to three operating systems with LLM-assisted development. I learn fast, sweat the details, and I'm <strong>looking for a student or junior software role</strong>.
           </p>
           <div class="about-chips">
             <span class="chip">🎓 TAU — CS + Entrepreneurship</span>
@@ -171,7 +171,7 @@
           <div class="about-card card-2">
             <div class="about-card-icon">🎸</div>
             <h3>Applied AI &amp; Audio</h3>
-            <p>PyTorch, neural source separation, NMF and DTW alignment for real-world music tools</p>
+            <p>LLM apps with document retrieval, neural source separation, NMF and DTW alignment for music tools</p>
           </div>
           <div class="about-card card-3">
             <div class="about-card-icon">📱</div>
@@ -231,12 +231,13 @@
             <span class="skill-tag tag-blue">CPU Emulation</span>
             <span class="skill-tag tag-pink">Computer Architecture</span>
             <span class="skill-tag tag-orange">Memory Management</span>
-            <span class="skill-tag tag-green">Neural Networks (CNN)</span>
+            <span class="skill-tag tag-green">Neural Networks (NumPy)</span>
             <span class="skill-tag tag-purple">Audio Source Separation</span>
             <span class="skill-tag tag-blue">NMF &amp; DTW</span>
             <span class="skill-tag tag-pink">Signal Processing</span>
             <span class="skill-tag tag-orange">REST APIs</span>
             <span class="skill-tag tag-green">Android Development</span>
+            <span class="skill-tag tag-blue">LLM Apps &amp; Retrieval</span>
             <span class="skill-tag tag-purple">LLM-Assisted Dev</span>
           </div>
         </div>
@@ -256,6 +257,8 @@
             <div class="tool-item"><span class="tool-icon">🎮</span><span>OpenGL / GLFW</span></div>
             <div class="tool-item"><span class="tool-icon">🐍</span><span>NumPy / sklearn</span></div>
             <div class="tool-item"><span class="tool-icon">🔌</span><span>CPython API</span></div>
+            <div class="tool-item"><span class="tool-icon">🖥️</span><span>Electron</span></div>
+            <div class="tool-item"><span class="tool-icon">🔁</span><span>GitHub Actions</span></div>
           </div>
         </div>
 
@@ -278,9 +281,9 @@
               <span class="badge-featured">Featured</span>
             </div>
           </div>
-          <h3 class="project-title">Game Boy (DMG) Emulator <span class="project-sub">/ from scratch</span></h3>
+          <h3 class="project-title">Game Boy (DMG) Emulator <span class="project-sub">/ in C</span></h3>
           <p class="project-desc">
-            A cycle-accurate Nintendo Game Boy emulator built from scratch in C99. It implements the full Sharp LR35902 instruction set (all 512 opcodes) with accurate flags, DAA, and hardware interrupts. The PPU renders background, window, and 40 sprites at 160×144 and ~59.7 FPS, and a 4-channel APU with a 512 Hz frame sequencer streams 44.1 kHz stereo audio through PulseAudio/ALSA. It also has MBC1/MBC3 banking, OAM DMA, 9-slot save states that serialize all hardware state, configurable key bindings, and an interactive terminal debugger.
+            A Nintendo Game Boy emulator in C99 with the full Sharp LR35902 instruction set, timers and hardware interrupts. The CPU passes all 11 of Blargg's instruction tests and the instruction-timing test. The PPU draws background, window and sprites line by line at 160×144 and ~59.7 FPS, and a 4-channel APU streams 44.1 kHz stereo audio. It also has MBC1/MBC3 ROM banking, OAM DMA, 9-slot save states, configurable key bindings and an interactive terminal debugger.
           </p>
           <div class="project-tech">
             <span class="tech-tag">C99</span>
@@ -295,6 +298,56 @@
           </div>
         </div>
 
+        <div class="project-card" id="proj-lazy-study">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">📚</div>
+            <div class="project-badges">
+              <span class="badge-featured">AI / LLM</span>
+            </div>
+          </div>
+          <h3 class="project-title">Lazy Study Helper</h3>
+          <p class="project-desc">
+            A desktop app that explains lecture slides one by one and cites the matching course-book pages. It searches your material with its own Hebrew-aware BM25 index, works with Claude, OpenAI, Gemini or local models, and ships installers for Windows, macOS and Linux.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Electron</span>
+            <span class="tech-tag">LLM APIs</span>
+            <span class="tech-tag">GitHub Actions</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/zivpeltz/lazy-study-helper" target="_blank" class="project-link">View on GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-guitaringo">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🎯</div>
+            <div class="project-badges">
+              <span class="badge-wip">Beta</span>
+            </div>
+          </div>
+          <h3 class="project-title">Guitaringo</h3>
+          <p class="project-desc">
+            A free, offline Android app for daily guitar practice: 66 short lessons, streaks and a skill path. It listens through the microphone and checks the chord you played, using FFT, YIN pitch detection and chord matching written in Kotlin with no audio library. The audio is tested on synthesized sound so far.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Kotlin</span>
+            <span class="tech-tag">Jetpack Compose</span>
+            <span class="tech-tag">Room</span>
+            <span class="tech-tag">FFT</span>
+            <span class="tech-tag">YIN</span>
+            <span class="tech-tag">CI</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/zivpeltz/guitaringo" target="_blank" class="project-link">View on GitHub ↗</a>
+          </div>
+        </div>
+
         <div class="project-card" id="proj-guitar">
           <div class="project-glow"></div>
           <div class="project-header">
@@ -305,7 +358,7 @@
           </div>
           <h3 class="project-title">Guitar Helper</h3>
           <p class="project-desc">
-            An AI music practice app that renders guitar tabs and plays them note-by-note in sync with the real recording, a backing track, or AI-separated stems (Demucs). Score-informed NMF with Wiener masking removes a single guitar part, and chroma-based DTW auto-sync with Theil–Sen tempo repair gets the median alignment error down to ~0.1 s.
+            An AI music practice app that renders guitar tabs and plays them note-by-note in sync with the real recording, a backing track, or AI-separated stems (Demucs). Score-informed NMF with Wiener masking removes a single guitar part, and chroma-based DTW auto-sync lines the tab up with the recording, with Theil–Sen tempo repair for outlier bars.
           </p>
           <div class="project-tech">
             <span class="tech-tag">TypeScript</span>
@@ -344,6 +397,30 @@
           </div>
         </div>
 
+        <div class="project-card" id="proj-promirror">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">📺</div>
+            <div class="project-badges">
+              <span class="badge-stars">⭐ 2</span>
+            </div>
+          </div>
+          <h3 class="project-title">ProMirror</h3>
+          <p class="project-desc">
+            Mirror an iPad's screen to a Windows or Linux PC over AirPlay, with no Apple TV. A Qt app built around the open-source UxPlay engine: it runs the engine, finds and fixes missing codecs or firewall rules, and only lets in devices you approve.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Qt / PySide6</span>
+            <span class="tech-tag">AirPlay</span>
+            <span class="tech-tag">Linux</span>
+            <span class="tech-tag">Windows</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/zivpeltz/ProMirror" target="_blank" class="project-link">View on GitHub ↗</a>
+          </div>
+        </div>
+
         <div class="project-card" id="proj-cheeseboxd">
           <div class="project-glow"></div>
           <div class="project-header">
@@ -354,7 +431,7 @@
           </div>
           <h3 class="project-title">Cheeseboxd</h3>
           <p class="project-desc">
-            A Letterboxd-style social rating platform for cheese. The REST API is built on Express, Zod and JWT auth, with trigram search (pg_trgm), rating histograms, user lists and Wikipedia API integration, all backed by PostgreSQL running in Docker.
+            A Letterboxd-style social rating platform for cheese. A React front end talks to a REST API built on Express, with Zod validation, JWT auth, filtered search, rating histograms, user lists and cheese descriptions from the Wikipedia API, all backed by PostgreSQL running in Docker.
           </p>
           <div class="project-tech">
             <span class="tech-tag">TypeScript</span>
@@ -396,13 +473,13 @@
           </div>
           <h3 class="project-title">Audio Genre Classifier</h3>
           <p class="project-desc">
-            A neural network I designed and trained to classify music genres. Its data pipeline converts audio signals into spectrogram images so the model can pick up genre patterns visually.
+            My high-school final project: a neural network written in plain NumPy, with no ML framework. It learns to tell 4 music genres apart from MFCC images of 800 songs, which a librosa pipeline extracts from the audio.
           </p>
           <div class="project-tech">
             <span class="tech-tag">Python</span>
             <span class="tech-tag">Neural Network</span>
-            <span class="tech-tag">Spectrograms</span>
-            <span class="tech-tag">Signal Processing</span>
+            <span class="tech-tag">NumPy</span>
+            <span class="tech-tag">MFCC</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/zivpeltz/Audio-Genre-Classifier" target="_blank" class="project-link">View on GitHub ↗</a>
@@ -416,21 +493,20 @@
           </div>
           <h3 class="project-title">Additional University Projects</h3>
           <p class="project-desc">
-            Team projects from my TAU coursework: a lexer in Lex/Flex (Compilation), Python networking (Communication Networks), C exercises like K-means and K-means++ (Software Project), and AVL trees, heaps and graph algorithms in Java and Python (Data Structures).
+            From my TAU coursework, mostly in teams: a compiler front end in Java with a lexer, parser and semantic analysis (Compilation), error correction with 2D parity and CRC over sockets (Computer Networks), K-means and K-means++ in C (Software Project), and an AVL tree and Fibonacci heap in Python and Java (Data Structures).
           </p>
           <div class="project-tech">
             <span class="tech-tag">C</span>
             <span class="tech-tag">Java</span>
             <span class="tech-tag">Python</span>
-            <span class="tech-tag">Lex/Flex</span>
+            <span class="tech-tag">JFlex / CUP</span>
             <span class="tech-tag">Networking</span>
-            <span class="tech-tag">Algorithms</span>
+            <span class="tech-tag">Data Structures</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseOne" target="_blank" class="project-link">KMeans ↗</a>
             <a href="https://github.com/zivpeltz/SoftwareProject-ExerciseTwo" target="_blank" class="project-link">KMeans++ ↗</a>
-            <a href="https://github.com/zivpeltz/DataStructures1" target="_blank" class="project-link">DS1 ↗</a>
-            <a href="https://github.com/zivpeltz/DataStructures2" target="_blank" class="project-link">DS2 ↗</a>
+            <a href="https://github.com/zivpeltz/DataStructures2" target="_blank" class="project-link">Fibonacci Heap ↗</a>
             <a href="https://github.com/zivpeltz" target="_blank" class="project-link">All repos ↗</a>
           </div>
         </div>
@@ -479,7 +555,7 @@
             <span class="timeline-kind">EDU</span>
           </div>
           <div class="timeline-body">
-            <h3>Irony Hey High School</h3>
+            <h3>Ironi Hey High School</h3>
             <p class="timeline-role">Mofet class · Physics &amp; Computer Science majors</p>
             <p>Full Matriculation with Honors (average <strong>117</strong>). Psychometric Entrance Test score: <strong>702</strong> (2022).</p>
           </div>
@@ -499,7 +575,7 @@
     <div class="section-inner">
       <div class="section-label">// get in touch</div>
       <h2 class="section-title">Let's Connect</h2>
-      <p class="contact-sub">I'm looking for my first software engineering role. If you have an opportunity, a cool project, or just want to chat, my inbox is open.</p>
+      <p class="contact-sub">I'm looking for a student or junior software role. If you have an opportunity, a cool project, or just want to chat, my inbox is open.</p>
       <div class="contact-cards">
         <a href="mailto:zivpeltz@gmail.com" class="contact-card" id="contact-email">
           <div class="contact-icon">✉️</div>
